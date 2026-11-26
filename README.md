@@ -8,21 +8,19 @@ My focus is on transforming raw data into meaningful insights through data clean
 
 I'm currently seeking an **entry-level Data Analyst opportunity**, where I can apply my analytical skills, contribute to data-driven decision-making, and continue developing professionally.
 
-## Featured Data Analytics Project
+## Featured Projects
+
+### [Medical Appointment No-Show Analysis](https://github.com/hamzah-ALhakem/medical-appointment-no-show-analysis)
+
+Analyzed 110,521 historical appointment records using SQL Server and built an Excel dashboard to explore attendance patterns. The overall no-show rate in the dataset was 20.2%.
+
+**Tools:** SQL Server, Excel
 
 ### [Retail Customer Behavior Analysis](https://github.com/hamzah-ALhakem/Retail-Customer-Behavior-Analysis)
 
-A retail analytics project focused on understanding customer behavior and extracting actionable business insights.
+Analyzed 3,900 synthetic customer records using Python and pandas, and built a four-page Power BI dashboard to explore purchasing patterns and customer segments.
 
 **Tools:** Python, pandas, Power BI
-
-**Project highlights:**
-- Data preparation and exploratory analysis using Python.
-- A four-page Power BI dashboard for visualizing retail data.
-- Business-focused analysis and reporting.
-- Supporting documentation and analytical findings.
-
-[**View Project Repository**](https://github.com/hamzah-ALhakem/Retail-Customer-Behavior-Analysis)
 
 ## Technical Skills
 
