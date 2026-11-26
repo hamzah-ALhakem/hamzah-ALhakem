@@ -2,11 +2,9 @@
 
 ### Data Analyst | Python • SQL • Excel • Power BI
 
-I'm a **Systems and Computer Engineering graduate** with completed training in Data Analysis and a strong interest in solving real-world business problems through data.
+I'm a **Systems and Computer Engineering graduate** from Al-Azhar University seeking an entry-level Data Analyst opportunity. I use Python, SQL, Excel, and Power BI to prepare data, explore patterns, and present findings through reports and dashboards.
 
-My focus is on transforming raw data into meaningful insights through data cleaning, exploratory data analysis, visualization, and business reporting.
-
-I'm currently seeking an **entry-level Data Analyst opportunity**, where I can apply my analytical skills, contribute to data-driven decision-making, and continue developing professionally.
+I also have training and project experience in machine learning classification.
 
 ## Featured Projects
 
@@ -40,14 +38,13 @@ Analyzed 3,900 synthetic customer records using Python and pandas, and built a f
 **Additional Knowledge**
 - Statistics
 - AI and Machine Learning Fundamentals
-- AI-Assisted Application Development
 
 ## Education & Training
 
-**Systems and Computer Engineering Graduate**
+**B.Sc. in Systems and Computer Engineering** — Al-Azhar University
 
-**Data Analysis Training**
-- Completed coursework in Data Analysis and developed practical analytical skills.
+**Data Analysis Training** — DoLab Academy
+- Completed training in data analysis and developed practical analytical skills.
 
 **Information Technology Institute (ITI)**
 - AI and Machine Learning Foundations – Level 1 (90 Hours)
@@ -59,4 +56,3 @@ Analyzed 3,900 synthetic customer records using Python and pandas, and built a f
 - **Location:** Cairo, Egypt
 - **LinkedIn:** [Hamzah Al-Hakem](https://www.linkedin.com/in/hamzah-alhakem/)
 
-I'm interested in entry-level Data Analyst opportunities across different industries.
